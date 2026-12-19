@@ -18,10 +18,13 @@ const (
 	defaultMaxDepth      = 50
 )
 
+var version = "dev"
+
 func main() {
 	app := &cli.App{
-		Name:  "jar_scanner",
-		Usage: "在 zip/jar（包括嵌套归档）中查找文件",
+		Name:    "jarscan",
+		Version: version,
+		Usage:   "在 zip/jar（包括嵌套归档）中查找文件",
 		Flags: []cli.Flag{
 			&cli.StringFlag{
 				Name:    "files-root",
@@ -62,7 +65,7 @@ func main() {
 				}
 			} else {
 				if len(positional) > 3 {
-					return cli.Exit("用法: find_file_in_jar [文件夹 [规则 [匹配模式]]]", 2)
+					return cli.Exit("用法: jarscan [文件夹 [规则 [匹配模式]]]", 2)
 				}
 				if len(positional) >= 1 {
 					root = positional[0]
