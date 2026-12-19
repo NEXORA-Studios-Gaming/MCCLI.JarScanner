@@ -1,0 +1,19 @@
+{
+  "migrated_version": "3.0.0",
+  "finalized": false,
+  "appliedAt": "2026-12-19T12:34:15.795Z",
+  "log": [
+    {
+      "action": "skipped:missing",
+      "from": "/Users/jimlin/Developer/Projects/Org.NEXORA-Studios-Gaming/Project MCTools/fileinjar/.unipi/config/compactor.json"
+    },
+    {
+      "action": "skipped:missing",
+      "from": "/Users/jimlin/Developer/Projects/Org.NEXORA-Studios-Gaming/Project MCTools/fileinjar/.unipi/fusion-preset.json"
+    },
+    {
+      "action": "skipped:missing",
+      "from": "/Users/jimlin/Developer/Projects/Org.NEXORA-Studios-Gaming/Project MCTools/fileinjar/.unipi/config/background-tasks.json"
+    }
+  ]
+}
